@@ -73,17 +73,17 @@
         <tr>
           <td class="px" style="padding:44px 20px 8px 20px;">
             <p class="light" style="margin:0 0 14px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#8f99a6;">Save the date</p>
-            <h1 class="display h1" style="margin:0 0 20px 0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-weight:400;font-size:21px;line-height:26px;text-transform:uppercase;color:#ffffff;">March 2027 Gnosis Classes!</h1>
-            <p class="light bt" style="margin:0 0 16px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:14px;line-height:22px;color:#c9ced6;">
+            <h1 class="display h1" style="margin:0 0 20px 0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-weight:400;font-size:18px;line-height:23px;text-transform:uppercase;color:#ffffff;">March 2027 Gnosis Classes!</h1>
+            <p class="light bt" style="margin:0 0 16px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#c9ced6;">
               Hello everybody,
             </p>
-            <p class="light bt" style="margin:0 0 16px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:14px;line-height:22px;color:#c9ced6;">
+            <p class="light bt" style="margin:0 0 16px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#c9ced6;">
               We're happy to share that a new series of public classes is coming to the Savannah Gnosis Center in March 2027.
             </p>
-            <p class="light bt" style="margin:0 0 16px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:14px;line-height:22px;color:#c9ced6;">
+            <p class="light bt" style="margin:0 0 16px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#c9ced6;">
               Each evening is a short talk followed by a guided meditation practice, a gentle way to begin exploring Gnosis through your own direct experience. No previous experience is needed.
             </p>
-            <p class="light bt" style="margin:0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:14px;line-height:22px;color:#c9ced6;">
+            <p class="light bt" style="margin:0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#c9ced6;">
               We're putting the final details together now. Keep an eye on your inbox: dates, times and how to register are coming soon.
             </p>
           </td>
@@ -96,21 +96,21 @@
               <tr>
                 <td style="padding:18px 0;border-bottom:1px solid #26303b;">
                   <p class="light" style="margin:0 0 6px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#8f99a6;">When</p>
-                  <p class="display val" style="margin:0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;text-transform:uppercase;color:#ffffff;">March 2027</p>
-                  <p class="light det" style="margin:4px 0 0 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:13px;line-height:19px;color:#c9ced6;">Exact dates and times coming soon</p>
+                  <p class="display val" style="margin:0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-size:13px;line-height:18px;text-transform:uppercase;color:#ffffff;">March 2027</p>
+                  <p class="light det" style="margin:4px 0 0 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;line-height:17px;color:#c9ced6;">Exact dates and times coming soon</p>
                 </td>
               </tr>
               <tr>
                 <td style="padding:18px 0;border-bottom:1px solid #26303b;">
                   <p class="light" style="margin:0 0 6px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#8f99a6;">Where</p>
-                  <p class="display val" style="margin:0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;text-transform:uppercase;color:#ffffff;">Savannah, Georgia</p>
+                  <p class="display val" style="margin:0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-size:13px;line-height:18px;text-transform:uppercase;color:#ffffff;">Savannah, Georgia</p>
                 </td>
               </tr>
               <tr>
                 <td style="padding:18px 0;">
                   <p class="light" style="margin:0 0 6px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#8f99a6;">Details</p>
-                  <p class="display val" style="margin:0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;text-transform:uppercase;color:#ffffff;">Coming soon</p>
-                  <p class="light det" style="margin:4px 0 0 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:13px;line-height:19px;color:#c9ced6;">Watch your inbox for the full schedule and registration</p>
+                  <p class="display val" style="margin:0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-size:13px;line-height:18px;text-transform:uppercase;color:#ffffff;">Coming soon</p>
+                  <p class="light det" style="margin:4px 0 0 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;line-height:17px;color:#c9ced6;">Watch your inbox for the full schedule and registration</p>
                 </td>
               </tr>
             </table>
@@ -120,14 +120,14 @@
         <!-- What we study -->
         <tr>
           <td class="px" style="padding:36px 20px 8px 20px;">
-            <h2 class="display h2" style="margin:0 0 14px 0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-weight:400;font-size:16px;line-height:22px;text-transform:uppercase;color:#ffffff;">What we explore</h2>
-            <p class="light bt" style="margin:0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:14px;line-height:22px;color:#c9ced6;">
+            <h2 class="display h2" style="margin:0 0 14px 0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-weight:400;font-size:14px;line-height:19px;text-transform:uppercase;color:#ffffff;">What we explore</h2>
+            <p class="light bt" style="margin:0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#c9ced6;">
               Gnosis is a practical and transcendental wisdom which anyone of good will and good heart can experience and benefit from in order to live a more peaceful, serene life and to know oneself truly as a soul, as a divine spark.
             </p>
-            <p class="light bt" style="margin:16px 0 0 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:14px;line-height:22px;color:#c9ced6;">
+            <p class="light bt" style="margin:16px 0 0 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#c9ced6;">
               So we study the wisdom of both East and West in a comprehensive, didactic way, unlike many other forms of spirituality that focus on one specific religion alone. Certainly, at the Savannah Gnostic Center we draw upon a wide body of resources for a very specific spiritual practice: that of radically transforming our consciousness, so as to reunite with divinity and procure the alleviation of suffering for all sentient beings.
             </p>
-            <p class="light bt" style="margin:16px 0 0 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:14px;line-height:22px;color:#c9ced6;">
+            <p class="light bt" style="margin:16px 0 0 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#c9ced6;">
               In the meantime, you can learn more about the center and what we study <a href="https://savgnosis.vercel.app/" target="_blank" style="color:#ffffff;text-decoration:underline;">on our website</a>.
             </p>
           </td>
@@ -152,7 +152,7 @@
             <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
               <tr>
                 <td style="border-left:2px solid #ffffff;padding:4px 0 4px 20px;">
-                  <p class="light q" style="margin:0 0 10px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:14px;line-height:22px;font-style:italic;color:#ffffff;">&ldquo;Gnosis lives in facts, withers away in abstractions, and is difficult to find even in the noblest of thoughts.&rdquo;</p>
+                  <p class="light q" style="margin:0 0 10px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;font-style:italic;color:#ffffff;">&ldquo;Gnosis lives in facts, withers away in abstractions, and is difficult to find even in the noblest of thoughts.&rdquo;</p>
                   <p class="light" style="margin:0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#8f99a6;">Samael Aun Weor</p>
                 </td>
               </tr>
@@ -169,8 +169,8 @@
                   <img src="https://savgnosis.vercel.app/email/ben-diana.jpg" width="60" height="60" alt="Ben and Diana" class="sig-img" style="width:60px;height:60px;border-radius:50%;">
                 </td>
                 <td valign="middle">
-                  <p class="light det" style="margin:0 0 6px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:13px;line-height:19px;color:#c9ced6;">Warmly,</p>
-                  <p class="display sig-name" style="margin:0 0 4px 0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-size:15px;line-height:20px;text-transform:uppercase;color:#ffffff;">Ben &amp; Diana</p>
+                  <p class="light det" style="margin:0 0 6px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;line-height:17px;color:#c9ced6;">Warmly,</p>
+                  <p class="display sig-name" style="margin:0 0 4px 0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-size:14px;line-height:19px;text-transform:uppercase;color:#ffffff;">Ben &amp; Diana</p>
                   <p class="light" style="margin:0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;line-height:18px;letter-spacing:2px;text-transform:uppercase;color:#8f99a6;">Directors, Savannah Gnosis Center</p>
                 </td>
               </tr>
