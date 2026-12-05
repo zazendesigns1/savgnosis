@@ -178,8 +178,6 @@
                     <a href="https://savgnosis.vercel.app/" target="_blank" style="color:#c9ced6;text-decoration:underline;">Website</a>
                     &nbsp;&middot;&nbsp;
                     <a href="https://www.facebook.com/SavannahGnosis" target="_blank" style="color:#c9ced6;text-decoration:underline;">Facebook</a>
-                    &nbsp;&middot;&nbsp;
-                    <a href="mailto:gnosissavannah@gmail.com" style="color:#c9ced6;text-decoration:underline;">gnosissavannah@gmail.com</a>
                   </p>
                   <p class="light" style="margin:0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:10px;line-height:16px;color:#6b7580;">
                     You're receiving this because you subscribed or contacted the Savannah Gnosis Center.<br>
