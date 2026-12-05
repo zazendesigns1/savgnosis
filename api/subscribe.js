@@ -18,6 +18,22 @@ module.exports = async function handler(req, res) {
     try { body = JSON.parse(body); } catch (e) { body = {}; }
   }
 
+  // Spam checks. Bots get a fake "ok" so they don't learn they were caught.
+  const origin = String(req.headers.origin || req.headers.referer || '');
+  const allowedOrigin = /^https:\/\/(savgnosis(-[a-z0-9-]+)?\.vercel\.app|(www\.)?savannahgnosis\.com)(\/|$)/i;
+  if (origin && !allowedOrigin.test(origin)) {
+    return res.status(403).json({ ok: false });
+  }
+  if (body.website) {
+    return res.status(200).json({ ok: true }); // honeypot field was filled in
+  }
+  if (body.t !== undefined) {
+    const elapsed = Number(body.t);
+    if (!Number.isFinite(elapsed) || elapsed < 3000) {
+      return res.status(200).json({ ok: true }); // submitted faster than a person could
+    }
+  }
+
   const email = String(body.email || '').trim().toLowerCase();
   const name = String(body.name || '').trim().slice(0, 100);
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254) {

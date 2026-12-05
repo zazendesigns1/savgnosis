@@ -473,5 +473,69 @@ wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
   });
 })();
 </script>
+
+<!-- SG subscribe bar -->
+<section id="sg-subscribe" aria-labelledby="sg-sub-title">
+	<style>
+		#sg-subscribe{background:#081018;color:#c9ced6;padding:56px 24px 64px;font-family:light,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;}
+		#sg-subscribe .sg-sub-inner{max-width:1240px;margin:0 auto;padding:40px 0 0;border-top:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:space-between;gap:40px;flex-wrap:wrap;}
+		#sg-subscribe .sg-sub-copy{flex:1 1 360px;}
+		#sg-subscribe h2{font-family:ginto,sans-serif;font-size:32px;line-height:1.1;letter-spacing:.02em;text-transform:uppercase;color:#fff;margin:0 0 10px;font-weight:400;}
+		#sg-subscribe p{margin:0;font-size:16px;line-height:1.5;letter-spacing:.04em;text-transform:uppercase;color:#c9ced6;}
+		#sg-subscribe form{flex:1 1 440px;display:flex;flex-wrap:wrap;gap:12px;margin:0;}
+		#sg-subscribe label.sg-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+		#sg-subscribe input[type="email"]{flex:1 1 240px;height:56px;margin:0;padding:0 18px;background:transparent;border:1px solid rgba(255,255,255,.35);border-radius:0;color:#fff;font:inherit;font-size:16px;letter-spacing:.04em;box-shadow:none;}
+		#sg-subscribe input[type="email"]::placeholder{color:rgba(255,255,255,.55);text-transform:uppercase;}
+		#sg-subscribe input[type="email"]:focus{outline:none;border-color:#fff;}
+		#sg-subscribe button{height:56px;padding:0 32px;background:#fff;color:#081018;border:0;border-radius:0;font-family:ginto,sans-serif;font-size:15px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;line-height:1;}
+		#sg-subscribe button:hover,#sg-subscribe button:focus-visible{background:#d9dde3;color:#081018;}
+		#sg-subscribe button[disabled]{opacity:.6;cursor:default;}
+		#sg-subscribe .sg-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;}
+		#sg-subscribe .sg-sub-note{flex-basis:100%;min-height:24px;margin:0;font-size:16px;letter-spacing:.02em;text-transform:none;color:#fff;}
+		#sg-subscribe .sg-sub-note.sg-err{color:#ff9a9a;}
+		@media (max-width:600px){#sg-subscribe{padding:40px 20px 48px;}#sg-subscribe h2{font-size:26px;}#sg-subscribe button{flex:1 1 100%;}}
+	</style>
+	<div class="sg-sub-inner">
+		<div class="sg-sub-copy">
+			<h2 id="sg-sub-title">Subscribe</h2>
+			<p>Latest news and upcoming classes</p>
+		</div>
+		<form id="sg-sub-form" novalidate>
+			<label class="sg-sr" for="sg-sub-email">Email address</label>
+			<input id="sg-sub-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+			<div class="sg-hp" aria-hidden="true"><label for="sg-sub-website">Website</label><input id="sg-sub-website" type="text" name="website" tabindex="-1" autocomplete="off"></div>
+			<button type="submit">Subscribe</button>
+			<p class="sg-sub-note" role="status" aria-live="polite"></p>
+		</form>
+	</div>
+	<script>
+	(function () {
+		var form = document.getElementById('sg-sub-form');
+		if (!form) return;
+		var loaded = Date.now();
+		var email = form.querySelector('#sg-sub-email');
+		var hp = form.querySelector('#sg-sub-website');
+		var btn = form.querySelector('button');
+		var note = form.querySelector('.sg-sub-note');
+		function say(msg, ok) { note.textContent = msg; note.className = 'sg-sub-note' + (ok ? '' : ' sg-err'); }
+		form.addEventListener('submit', function (e) {
+			e.preventDefault();
+			var v = email.value.trim();
+			if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) { say('Please enter a valid email address.', false); email.focus(); return; }
+			btn.disabled = true; btn.textContent = 'Sending...';
+			fetch('/api/subscribe', {
+				method: 'POST',
+				headers: { 'Content-Type': 'application/json' },
+				body: JSON.stringify({ email: v, website: hp.value, t: Date.now() - loaded })
+			}).then(function (r) { return r.json().catch(function () { return {}; }); }).then(function (res) {
+				if (res && res.ok) { form.reset(); say("You're subscribed! Watch your inbox for news and upcoming classes. 🎉", true); }
+				else { say('Sorry, something went wrong. Please try again in a moment.', false); }
+			}).catch(function () {
+				say('Sorry, something went wrong. Please try again in a moment.', false);
+			}).then(function () { btn.disabled = false; btn.textContent = 'Subscribe'; });
+		});
+	})();
+	</script>
+</section>
 </body>
 </html>
