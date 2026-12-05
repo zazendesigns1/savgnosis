@@ -23,7 +23,6 @@
     .container{width:100% !important;}
     .px{padding-left:22px !important;padding-right:22px !important;}
     .h1{font-size:22px !important;line-height:28px !important;}
-    .btn a{display:block !important;}
     .bt{font-size:15px !important;line-height:24px !important;}
     .sig-name{font-size:16px !important;}
     .sig-img{width:64px !important;height:64px !important;}
@@ -136,8 +135,8 @@
           <td class="px" style="padding:24px 28px 0 28px;">
             <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="btn">
               <tr>
-                <td align="center" bgcolor="#ffffff" style="background-color:#ffffff;">
-                  <a href="https://savgnosis.vercel.app/" target="_blank" class="display" style="display:inline-block;padding:18px 34px;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-size:15px;line-height:18px;letter-spacing:2px;text-transform:uppercase;color:#081018;text-decoration:none;background-color:#ffffff;">Visit our website</a>
+                <td align="center" style="border:2px solid #ffffff;">
+                  <a href="https://savgnosis.vercel.app/" target="_blank" class="display" style="display:inline-block;padding:13px 26px;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-size:13px;line-height:16px;letter-spacing:2px;text-transform:uppercase;color:#ffffff;text-decoration:none;">Visit our website</a>
                 </td>
               </tr>
             </table>
