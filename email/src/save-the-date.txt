@@ -28,6 +28,7 @@
     .val{font-size:16px !important;line-height:22px !important;}
     .det{font-size:14px !important;line-height:21px !important;}
     .sig-name{font-size:15px !important;line-height:20px !important;}
+    .brand{font-size:12px !important;letter-spacing:3px !important;}
     .sig-img{width:76px !important;height:76px !important;}
   }
 </style>
@@ -54,7 +55,7 @@
                 <td width="56" valign="middle">
                   <a href="https://savgnosis.vercel.app/" target="_blank"><img src="https://savgnosis.vercel.app/wp-content/uploads/2025/03/Pegasus-greyscale-logo-2-2-e1696208900267-1-150x150.png" width="48" height="48" alt="Savannah Gnosis Center" style="width:48px;height:48px;border-radius:24px;"></a>
                 </td>
-                <td valign="middle" class="light" style="font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#c9ced6;">
+                <td valign="middle" class="light brand" style="font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:10px;letter-spacing:2px;white-space:nowrap;text-transform:uppercase;color:#c9ced6;">
                   Savannah Gnosis Center
                 </td>
               </tr>
