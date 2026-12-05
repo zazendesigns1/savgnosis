@@ -21,7 +21,7 @@
   .light{font-family:'GintoLight',Helvetica,Arial,sans-serif;}
   @media screen and (min-width:621px){
     .px{padding-left:28px !important;padding-right:28px !important;}
-    .h1{font-size:26px !important;line-height:32px !important;}
+    .h1{font-size:32px !important;line-height:38px !important;}
     .h2{font-size:19px !important;line-height:24px !important;}
     .bt{font-size:15px !important;line-height:24px !important;}
     .q{font-size:16px !important;line-height:26px !important;}
@@ -74,7 +74,7 @@
         <tr>
           <td class="px" style="padding:44px 20px 8px 20px;">
             <p class="light" style="margin:0 0 14px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#8f99a6;">Save the date</p>
-            <h1 class="display h1" style="margin:0 0 20px 0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-weight:400;font-size:16px;line-height:21px;text-transform:uppercase;color:#ffffff;">March 2027<br>Gnosis Classes!</h1>
+            <h1 class="display h1" style="margin:0 0 20px 0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-weight:400;font-size:22px;line-height:27px;text-transform:uppercase;color:#ffffff;">March 2027<br>Gnosis Classes!</h1>
             <p class="light bt" style="margin:0 0 16px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;line-height:18px;color:#c9ced6;">
               Hello everybody,
             </p>
