@@ -449,6 +449,14 @@ wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
     var old = label ? label.textContent : '';
     if (btn) btn.disabled = true;
     if (label) label.textContent = 'SENDING...';
+    try {
+      fetch('/api/subscribe', {
+        method: 'POST',
+        keepalive: true,
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: data.email, name: data.name })
+      }).catch(function () {});
+    } catch (err) {}
     fetch('https://api.web3forms.com/submit', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
