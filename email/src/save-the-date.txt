@@ -73,7 +73,7 @@
         <tr>
           <td class="px" style="padding:44px 20px 8px 20px;">
             <p class="light" style="margin:0 0 14px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#8f99a6;">Save the date</p>
-            <h1 class="display h1" style="margin:0 0 20px 0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-weight:400;font-size:16px;line-height:21px;text-transform:uppercase;color:#ffffff;">March 2027 Gnosis Classes!</h1>
+            <h1 class="display h1" style="margin:0 0 20px 0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-weight:400;font-size:16px;line-height:21px;text-transform:uppercase;color:#ffffff;">March 2027<br>Gnosis Classes!</h1>
             <p class="light bt" style="margin:0 0 16px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;line-height:18px;color:#c9ced6;">
               Hello everybody,
             </p>
@@ -146,20 +146,6 @@
           </td>
         </tr>
 
-        <!-- Quote -->
-        <tr>
-          <td class="px" style="padding:36px 20px 8px 20px;">
-            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-              <tr>
-                <td style="border-left:2px solid #ffffff;padding:4px 0 4px 20px;">
-                  <p class="light q" style="margin:0 0 10px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;line-height:18px;font-style:italic;color:#ffffff;">&ldquo;Gnosis lives in facts, withers away in abstractions, and is difficult to find even in the noblest of thoughts.&rdquo;</p>
-                  <p class="light" style="margin:0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#8f99a6;">Samael Aun Weor</p>
-                </td>
-              </tr>
-            </table>
-          </td>
-        </tr>
-
         <!-- Signature -->
         <tr>
           <td class="px" style="padding:44px 20px 8px 20px;">
@@ -171,7 +157,7 @@
                 <td valign="middle">
                   <p class="light det" style="margin:0 0 6px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:11px;line-height:16px;color:#c9ced6;">Warmly,</p>
                   <p class="display sig-name" style="margin:0 0 4px 0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-size:12px;line-height:16px;text-transform:uppercase;color:#ffffff;">Ben &amp; Diana</p>
-                  <p class="light" style="margin:0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:10px;line-height:14px;letter-spacing:1.5px;text-transform:uppercase;color:#8f99a6;">Directors, Savannah Gnosis Center</p>
+                  <p class="light" style="margin:0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:10px;line-height:14px;letter-spacing:1.5px;text-transform:uppercase;color:#8f99a6;">Directors</p>
                 </td>
               </tr>
             </table>
