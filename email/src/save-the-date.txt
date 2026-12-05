@@ -73,7 +73,7 @@
         <!-- Headline + intro -->
         <tr>
           <td class="px" style="padding:44px 20px 8px 20px;">
-            <p class="light" style="margin:0 0 14px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#8f99a6;">Save the date</p>
+            <p class="light" style="margin:0 0 14px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#8f99a6;">Save the date</p>
             <h1 class="display h1" style="margin:0 0 20px 0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-weight:400;font-size:22px;line-height:27px;text-transform:uppercase;color:#ffffff;">March 2027<br>Gnosis Classes!</h1>
             <p class="light bt" style="margin:0 0 16px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;line-height:18px;color:#c9ced6;">
               Hello everybody,
