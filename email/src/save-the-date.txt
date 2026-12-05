@@ -52,10 +52,10 @@
             <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
               <tr>
                 <td width="56" valign="middle">
-                  <a href="https://savgnosis.vercel.app/" target="_blank"><img src="https://savgnosis.vercel.app/wp-content/uploads/2025/03/Pegasus-greyscale-logo-2-2-e1696208900267-1-150x150.png" width="48" height="48" alt="Savannah Gnostic Center" style="width:48px;height:48px;border-radius:24px;"></a>
+                  <a href="https://savgnosis.vercel.app/" target="_blank"><img src="https://savgnosis.vercel.app/wp-content/uploads/2025/03/Pegasus-greyscale-logo-2-2-e1696208900267-1-150x150.png" width="48" height="48" alt="Savannah Gnosis Center" style="width:48px;height:48px;border-radius:24px;"></a>
                 </td>
                 <td valign="middle" class="light" style="font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#c9ced6;">
-                  Savannah Gnostic Center
+                  Savannah Gnosis Center
                 </td>
               </tr>
             </table>
@@ -125,7 +125,7 @@
               Gnosis is a practical and transcendental wisdom which anyone of good will and good heart can experience and benefit from in order to live a more peaceful, serene life and to know oneself truly as a soul, as a divine spark.
             </p>
             <p class="light bt" style="margin:16px 0 0 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;line-height:18px;color:#c9ced6;">
-              So we study the wisdom of both East and West in a comprehensive, didactic way, unlike many other forms of spirituality that focus on one specific religion alone. Certainly, at the Savannah Gnostic Center we draw upon a wide body of resources for a very specific spiritual practice: that of radically transforming our consciousness, so as to reunite with divinity and procure the alleviation of suffering for all sentient beings.
+              So we study the wisdom of both East and West in a comprehensive, didactic way, unlike many other forms of spirituality that focus on one specific religion alone. Certainly, at the Savannah Gnosis Center we draw upon a wide body of resources for a very specific spiritual practice: that of radically transforming our consciousness, so as to reunite with divinity and procure the alleviation of suffering for all sentient beings.
             </p>
             <p class="light bt" style="margin:16px 0 0 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;line-height:18px;color:#c9ced6;">
               In the meantime, you can learn more about the center and what we study <a href="https://savgnosis.vercel.app/" target="_blank" style="color:#ffffff;text-decoration:underline;">on our website</a>.
@@ -195,7 +195,7 @@
                     <a href="mailto:gnosissavannah@gmail.com" style="color:#c9ced6;text-decoration:underline;">gnosissavannah@gmail.com</a>
                   </p>
                   <p class="light" style="margin:0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:10px;line-height:16px;color:#6b7580;">
-                    You're receiving this because you subscribed or contacted the Savannah Gnostic Center.<br>
+                    You're receiving this because you subscribed or contacted the Savannah Gnosis Center.<br>
                     <a href="{$unsubscribe}" style="color:#8f99a6;text-decoration:underline;">Unsubscribe</a>
                   </p>
                 </td>
