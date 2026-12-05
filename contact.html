@@ -281,8 +281,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 					<textarea class="elementor-field-textual elementor-field  elementor-size-xl" name="form_fields[message]" id="form-field-message" rows="7" placeholder="Comments" required="required"></textarea>				</div>
 								<div class="elementor-field-type-checkbox elementor-field-group elementor-column elementor-field-group-interested elementor-col-100">
 												<label for="form-field-interested" class="elementor-field-label">
-								I'M INTERESTED IN ATTENDING SAVANNAH'S WEDNESDAY CLASSES AT 7PM							</label>
-						<div class="elementor-field-subgroup  elementor-subgroup-inline"><span class="elementor-field-option"><input type="checkbox" value="YES" id="form-field-interested-0" name="form_fields[interested][]"> <label for="form-field-interested-0">YES</label></span><span class="elementor-field-option"><input type="checkbox" value="NO" id="form-field-interested-1" name="form_fields[interested][]"> <label for="form-field-interested-1">NO</label></span><span class="elementor-field-option"><input type="checkbox" value="NEED MORE INFO" id="form-field-interested-2" name="form_fields[interested][]"> <label for="form-field-interested-2">NEED MORE INFO</label></span></div>				</div>
+								I WOULD LIKE TO ATTEND THE NEW MARCH CLASSES (DATES TO BE DETERMINED)							</label>
+						<div class="elementor-field-subgroup  elementor-subgroup-inline"><span class="elementor-field-option"><input type="checkbox" value="YES" id="form-field-interested-0" name="form_fields[interested][]"> <label for="form-field-interested-0">YES</label></span><span class="elementor-field-option"><input type="checkbox" value="NO" id="form-field-interested-1" name="form_fields[interested][]"> <label for="form-field-interested-1">NO</label></span></div>				</div>
 								<div class="elementor-field-type-number elementor-field-group elementor-column elementor-field-group-math_question elementor-col-100 elementor-field-required elementor-mark-required">
 								<input type="number" name="form_fields[math_question]" id="form-field-math_question" class="elementor-field elementor-size-xl  elementor-field-textual" placeholder="10+10=?" required="required" min="20" max="20" >
 						</div>
@@ -429,6 +429,8 @@ wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
     note.textContent = msg;
     note.style.color = ok ? '#ffffff' : '#ff9a9a';
   }
+  var intBoxes = form.querySelectorAll('[name="form_fields[interested][]"]');
+  Array.prototype.forEach.call(intBoxes, function (b) { b.addEventListener('change', function () { if (b.checked) Array.prototype.forEach.call(intBoxes, function (o) { if (o !== b) o.checked = false; }); }); });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     if (!form.checkValidity()) { form.reportValidity(); return; }
@@ -444,7 +446,7 @@ wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
       email: g('form_fields[email]'),
       'How did you find us': g('form_fields[findus]'),
       message: g('form_fields[message]'),
-      'Interested in Wednesday classes at 7pm': interested || '(not answered)'
+      'Would like to attend the new March classes': interested || '(not answered)'
     };
     var old = label ? label.textContent : '';
     if (btn) btn.disabled = true;
