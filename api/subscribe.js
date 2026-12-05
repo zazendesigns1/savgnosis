@@ -8,11 +8,6 @@ module.exports = async function handler(req, res) {
     return res.status(405).json({ ok: false, error: 'Method not allowed' });
   }
 
-  const apiKey = process.env.MAILERLITE_API_KEY;
-  if (!apiKey) {
-    return res.status(500).json({ ok: false, error: 'MailerLite is not configured' });
-  }
-
   let body = req.body || {};
   if (typeof body === 'string') {
     try { body = JSON.parse(body); } catch (e) { body = {}; }
@@ -38,6 +33,11 @@ module.exports = async function handler(req, res) {
   const name = String(body.name || '').trim().slice(0, 100);
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254) {
     return res.status(400).json({ ok: false, error: 'Invalid email' });
+  }
+
+  const apiKey = process.env.MAILERLITE_API_KEY;
+  if (!apiKey) {
+    return res.status(500).json({ ok: false, error: 'MailerLite is not configured' });
   }
 
   const payload = { email, fields: {} };
