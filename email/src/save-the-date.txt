@@ -29,7 +29,7 @@
     .det{font-size:14px !important;line-height:21px !important;}
     .sig-name{font-size:15px !important;line-height:20px !important;}
     .brand{font-size:12px !important;letter-spacing:3px !important;}
-    .sig-img{width:76px !important;height:76px !important;}
+    .sig-img{width:92px !important;height:92px !important;}
   }
 </style>
 </head>
@@ -153,7 +153,7 @@
             <table role="presentation" cellpadding="0" cellspacing="0" border="0">
               <tr>
                 <td valign="middle" style="padding-right:16px;">
-                  <img src="https://savgnosis.vercel.app/email/ben-diana.jpg" width="60" height="60" alt="Ben and Diana" class="sig-img" style="width:60px;height:60px;border-radius:50%;">
+                  <img src="https://savgnosis.vercel.app/email/ben-diana.jpg" width="84" height="84" alt="Ben and Diana" class="sig-img" style="width:84px;height:84px;border-radius:50%;">
                 </td>
                 <td valign="middle">
                   <p class="light det" style="margin:0 0 6px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:11px;line-height:16px;color:#c9ced6;">Warmly,</p>
