@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="x-apple-disable-message-reformatting">
+<meta name="color-scheme" content="dark">
+<meta name="supported-color-schemes" content="dark">
+<title>Save the date: Gnosis classes return in March 2027</title>
+<!--[if mso]><noscript><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml></noscript><![endif]-->
+<style>
+  @font-face{font-family:'Ginto';font-style:normal;font-weight:400;src:url(https://savgnosis.vercel.app/wp-content/uploads/useanyfont/6953Ginto.woff2) format('woff2');}
+  @font-face{font-family:'GintoLight';font-style:normal;font-weight:400;src:url(https://savgnosis.vercel.app/wp-content/uploads/useanyfont/391Light.woff2) format('woff2');}
+  body,table,td,a{-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;}
+  table,td{mso-table-lspace:0pt;mso-table-rspace:0pt;}
+  img{-ms-interpolation-mode:bicubic;border:0;outline:none;text-decoration:none;display:block;}
+  body{margin:0 !important;padding:0 !important;width:100% !important;background-color:#081018;}
+  a{color:#ffffff;}
+  .display{font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;}
+  .light{font-family:'GintoLight',Helvetica,Arial,sans-serif;}
+  @media screen and (max-width:620px){
+    .container{width:100% !important;}
+    .px{padding-left:22px !important;padding-right:22px !important;}
+    .h1{font-size:22px !important;line-height:28px !important;}
+    .btn a{display:block !important;}
+    .bt{font-size:15px !important;line-height:24px !important;}
+    .sig-name{font-size:16px !important;}
+    .sig-img{width:64px !important;height:64px !important;}
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#081018;">
+
+<!-- Preheader (shows as the inbox preview text) -->
+<div style="display:none;max-height:0;overflow:hidden;mso-hide:all;font-size:1px;line-height:1px;color:#081018;opacity:0;">
+  A new series of public classes begins in Savannah in March 2027. Full details are coming soon.&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;
+</div>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#081018;">
+  <tr>
+    <td align="center" style="padding:0;">
+
+      <!--[if mso]><table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]-->
+      <table role="presentation" class="container" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;margin:0 auto;">
+
+        <!-- Logo bar -->
+        <tr>
+          <td class="px" style="padding:32px 28px 24px 28px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td width="56" valign="middle">
+                  <a href="https://savgnosis.vercel.app/" target="_blank"><img src="https://savgnosis.vercel.app/wp-content/uploads/2025/03/Pegasus-greyscale-logo-2-2-e1696208900267-1-150x150.png" width="48" height="48" alt="Savannah Gnostic Center" style="width:48px;height:48px;border-radius:24px;"></a>
+                </td>
+                <td valign="middle" class="light" style="font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#c9ced6;">
+                  Savannah Gnostic Center
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Hero image -->
+        <tr>
+          <td style="padding:0;">
+            <a href="https://savgnosis.vercel.app/" target="_blank"><img src="https://savgnosis.vercel.app/wp-content/uploads/2025/11/roerich-and-we-are-opening-the-gates.jpg" width="600" alt="And We Are Opening the Gates, painting by Nicholas Roerich" style="width:100%;max-width:600px;height:auto;border-radius:12px;"></a>
+          </td>
+        </tr>
+
+        <!-- Headline + intro -->
+        <tr>
+          <td class="px" style="padding:44px 28px 8px 28px;">
+            <p class="light" style="margin:0 0 14px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#8f99a6;">Save the date</p>
+            <h1 class="display h1" style="margin:0 0 20px 0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-weight:400;font-size:26px;line-height:32px;text-transform:uppercase;color:#ffffff;">March 2027 Gnosis Classes!</h1>
+            <p class="light bt" style="margin:0 0 16px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#c9ced6;">
+              Hello everybody,
+            </p>
+            <p class="light bt" style="margin:0 0 16px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#c9ced6;">
+              We're happy to share that a new series of public classes is coming to the Savannah Gnosis Center in March 2027.
+            </p>
+            <p class="light bt" style="margin:0 0 16px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#c9ced6;">
+              Each evening is a short talk followed by a guided meditation practice, a gentle way to begin exploring Gnosis through your own direct experience. No previous experience is needed.
+            </p>
+            <p class="light bt" style="margin:0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#c9ced6;">
+              We're putting the final details together now. Keep an eye on your inbox: dates, times and how to register are coming soon.
+            </p>
+          </td>
+        </tr>
+
+        <!-- Save-the-date details (single column on every device) -->
+        <tr>
+          <td class="px" style="padding:36px 28px 8px 28px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #26303b;border-bottom:1px solid #26303b;">
+              <tr>
+                <td style="padding:18px 0;border-bottom:1px solid #26303b;">
+                  <p class="light" style="margin:0 0 6px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#8f99a6;">When</p>
+                  <p class="display" style="margin:0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-size:16px;line-height:22px;text-transform:uppercase;color:#ffffff;">March 2027</p>
+                  <p class="light" style="margin:4px 0 0 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:14px;line-height:21px;color:#c9ced6;">Exact dates and times coming soon</p>
+                </td>
+              </tr>
+              <tr>
+                <td style="padding:18px 0;border-bottom:1px solid #26303b;">
+                  <p class="light" style="margin:0 0 6px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#8f99a6;">Where</p>
+                  <p class="display" style="margin:0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-size:16px;line-height:22px;text-transform:uppercase;color:#ffffff;">Savannah, Georgia</p>
+                </td>
+              </tr>
+              <tr>
+                <td style="padding:18px 0;">
+                  <p class="light" style="margin:0 0 6px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#8f99a6;">Details</p>
+                  <p class="display" style="margin:0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-size:16px;line-height:22px;text-transform:uppercase;color:#ffffff;">Coming soon</p>
+                  <p class="light" style="margin:4px 0 0 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:14px;line-height:21px;color:#c9ced6;">Watch your inbox for the full schedule and registration</p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- What we study -->
+        <tr>
+          <td class="px" style="padding:36px 28px 8px 28px;">
+            <h2 class="display" style="margin:0 0 14px 0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-weight:400;font-size:19px;line-height:24px;text-transform:uppercase;color:#ffffff;">What we explore</h2>
+            <p class="light bt" style="margin:0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#c9ced6;">
+              Gnosis is a practical and transcendental wisdom which anyone of good will and good heart can experience and benefit from in order to live a more peaceful, serene life and to know oneself truly as a soul, as a divine spark.
+            </p>
+            <p class="light bt" style="margin:16px 0 0 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#c9ced6;">
+              So we study the wisdom of both East and West in a comprehensive, didactic way, unlike many other forms of spirituality that focus on one specific religion alone. Certainly, at the Savannah Gnostic Center we draw upon a wide body of resources for a very specific spiritual practice: that of radically transforming our consciousness, so as to reunite with divinity and procure the alleviation of suffering for all sentient beings.
+            </p>
+            <p class="light bt" style="margin:16px 0 0 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#c9ced6;">
+              In the meantime, you can learn more about the center and what we study <a href="https://savgnosis.vercel.app/" target="_blank" style="color:#ffffff;text-decoration:underline;">on our website</a>.
+            </p>
+          </td>
+        </tr>
+
+        <!-- Button -->
+        <tr>
+          <td class="px" style="padding:24px 28px 0 28px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="btn">
+              <tr>
+                <td align="center" bgcolor="#ffffff" style="background-color:#ffffff;">
+                  <a href="https://savgnosis.vercel.app/" target="_blank" class="display" style="display:inline-block;padding:18px 34px;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-size:15px;line-height:18px;letter-spacing:2px;text-transform:uppercase;color:#081018;text-decoration:none;background-color:#ffffff;">Visit our website</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Quote -->
+        <tr>
+          <td class="px" style="padding:36px 28px 8px 28px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td style="border-left:2px solid #ffffff;padding:4px 0 4px 20px;">
+                  <p class="light" style="margin:0 0 10px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:16px;line-height:26px;font-style:italic;color:#ffffff;">&ldquo;Gnosis lives in facts, withers away in abstractions, and is difficult to find even in the noblest of thoughts.&rdquo;</p>
+                  <p class="light" style="margin:0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#8f99a6;">Samael Aun Weor</p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Signature -->
+        <tr>
+          <td class="px" style="padding:44px 28px 8px 28px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td valign="middle" style="padding-right:16px;">
+                  <img src="https://savgnosis.vercel.app/email/ben-diana.jpg" width="76" height="76" alt="Ben and Diana" class="sig-img" style="width:76px;height:76px;border-radius:38px;">
+                </td>
+                <td valign="middle">
+                  <p class="light" style="margin:0 0 6px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:14px;line-height:21px;color:#c9ced6;">Warmly,</p>
+                  <p class="display sig-name" style="margin:0 0 4px 0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-size:17px;line-height:22px;text-transform:uppercase;color:#ffffff;">Ben &amp; Diana</p>
+                  <p class="light" style="margin:0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;line-height:18px;letter-spacing:2px;text-transform:uppercase;color:#8f99a6;">Directors, Savannah Gnosis Center</p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Footer -->
+        <tr>
+          <td class="px" style="padding:48px 28px 40px 28px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #26303b;">
+              <tr>
+                <td style="padding-top:28px;">
+                  <p class="light" style="margin:0 0 14px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;line-height:20px;letter-spacing:1px;text-transform:uppercase;color:#8f99a6;">
+                    Affiliated with the Gnostic Society Samael Aun Weor, an international organization with teaching centers throughout the world.
+                  </p>
+                  <p class="light" style="margin:0 0 14px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:13px;line-height:22px;color:#8f99a6;">
+                    <a href="https://savgnosis.vercel.app/" target="_blank" style="color:#c9ced6;text-decoration:underline;">Website</a>
+                    &nbsp;&middot;&nbsp;
+                    <a href="https://www.facebook.com/SavannahGnosis" target="_blank" style="color:#c9ced6;text-decoration:underline;">Facebook</a>
+                    &nbsp;&middot;&nbsp;
+                    <a href="mailto:gnosissavannah@gmail.com" style="color:#c9ced6;text-decoration:underline;">gnosissavannah@gmail.com</a>
+                  </p>
+                  <p class="light" style="margin:0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:12px;line-height:20px;color:#6b7580;">
+                    You're receiving this because you subscribed or contacted the Savannah Gnostic Center.<br>
+                    <a href="{$unsubscribe}" style="color:#8f99a6;text-decoration:underline;">Unsubscribe</a>
+                  </p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+      </table>
+      <!--[if mso]></td></tr></table><![endif]-->
+
+    </td>
+  </tr>
+</table>
+</body>
+</html>
