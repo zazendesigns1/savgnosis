@@ -528,7 +528,18 @@ wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
 				headers: { 'Content-Type': 'application/json' },
 				body: JSON.stringify({ email: v, website: hp.value, t: Date.now() - loaded })
 			}).then(function (r) { return r.json().catch(function () { return {}; }); }).then(function (res) {
-				if (res && res.ok) { form.reset(); say("You're subscribed! Watch your inbox for news and upcoming classes. 🎉", true); }
+				if (res && res.ok) {
+					if (!hp.value && Date.now() - loaded >= 3000) {
+						try {
+							fetch('https://api.web3forms.com/submit', {
+								method: 'POST',
+								keepalive: true,
+								headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+								body: JSON.stringify({ access_key: '0902f5ca-0fb2-4515-910f-67470f509683', subject: 'New subscriber on the Savannah Gnosis website', from_name: 'Savannah Gnosis website', email: v, message: v + ' just subscribed to news and upcoming classes. They have been added to MailerLite.' })
+							}).catch(function () {});
+						} catch (err) {}
+					}
+					form.reset(); say("You're subscribed! Watch your inbox for news and upcoming classes. 🎉", true); }
 				else { say('Sorry, something went wrong. Please try again in a moment.', false); }
 			}).catch(function () {
 				say('Sorry, something went wrong. Please try again in a moment.', false);
