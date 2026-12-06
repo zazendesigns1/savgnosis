@@ -102,7 +102,7 @@
                 <td style="padding:18px 0;border-bottom:1px solid #26303b;">
                   <p class="light" style="margin:0 0 6px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#8f99a6;">Where</p>
                   <p class="display val" style="margin:0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-size:12px;line-height:17px;text-transform:uppercase;color:#ffffff;">Savannah Gnosis Center</p>
-                  <p class="light det" style="margin:4px 0 0 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:11px;line-height:16px;color:#c9ced6;"><a href="https://www.google.com/maps/search/?api=1&amp;query=5002+Compton+Rd+Savannah+GA" target="_blank" style="color:#c9ced6;text-decoration:underline;">5002 Compton Rd, Savannah</a></p>
+                  <p class="light det" style="margin:4px 0 0 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:11px;line-height:16px;color:#c9ced6;">Near Thunderbolt, Savannah, GA</p>
                 </td>
               </tr>
               <tr>
