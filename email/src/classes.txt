@@ -109,7 +109,7 @@
                 <td style="padding:18px 0;">
                   <p class="light" style="margin:0 0 6px 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#8f99a6;">Cost</p>
                   <p class="display val" style="margin:0;font-family:'Ginto',Arial Black,Arial,Helvetica,sans-serif;font-size:12px;line-height:17px;text-transform:uppercase;color:#ffffff;">First 2 weeks free</p>
-                  <p class="light det" style="margin:4px 0 0 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:11px;line-height:16px;color:#c9ced6;">See if Gnosis is for you! The center runs on donations, so after that the suggested donation is $15 per week, per person.</p>
+                  <p class="light det" style="margin:4px 0 0 0;font-family:'GintoLight',Helvetica,Arial,sans-serif;font-size:11px;line-height:16px;color:#c9ced6;">See if Gnosis is for you! The center runs on donations, so after that the suggested donation is $20 per week, per person.</p>
                 </td>
               </tr>
             </table>
