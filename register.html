@@ -467,6 +467,14 @@ wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
         body: JSON.stringify({ email: data.email, name: data.name })
       }).catch(function () {});
     } catch (err) {}
+    try {
+      var labels = { name: 'Name', email: 'Email', phone: 'Phone', message: 'Message' };
+      var skip = { access_key: 1, subject: 1, from_name: 1 };
+      var row = new URLSearchParams(), order = [];
+      Object.keys(data).forEach(function (k) { if (skip[k]) return; var h = labels[k] || k; order.push(h); row.append(h, data[k]); });
+      row.append('_sheet', 'Registrations'); row.append('_fields', order.join('|'));
+      fetch('https://script.google.com/macros/s/AKfycbzxBTXrw05o6llfmR2glt020mXG1qrNQGwgrgfiiVmXf-gcV7QXUnZPJDTG9n1pdriIKQ/exec', { method: 'POST', mode: 'no-cors', keepalive: true, body: row }).catch(function () {});
+    } catch (err) {}
     fetch('https://api.web3forms.com/submit', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
